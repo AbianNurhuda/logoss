@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu - LOGOS Coffee</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+  <!-- Tambahkan CSS custom jika ada -->
+</head>
+<body>
+
+  <!-- Navbar (opsional: sama seperti di index.html) -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">LOGOS COFFEE</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto fs-5">
+          <li class="nav-item"><a class="nav-link" href="index.html">AboutUs</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Contact</a></li>
+        </ul>
+  
+     <!-- Search Bar Desain Elegan -->
+  <div class="d-flex align-items-center justify-content-center w-10">
+    <form class="d-flex align-items-center px-2 py-2 shadow-sm bg-light" style="border-radius: 50px; width: 100%; max-width: 400px;">
+      <i class="bi bi-search text-muted me-1 fs-5"></i>
+      <input type="search" class="form-control border-0 bg-transparent" placeholder="Cari kopi terbaik..." aria-label="Search" style="outline: none;">
+      <button class="btn btn-dark rounded-pill ms-2 px-4" type="submit">Cari</button>
+    </form>
+  </div>
+    
+  
+        <!-- Troli dan Akun -->
+        <div class="d-flex align-items-center">
+          <!-- Troli -->
+          <div class="dropdown me-3">
+            <a class="btn btn-outline-dark dropdown-toggle" href="#" role="button" id="cartDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-cart-fill me-1"></i>
+              <span class="badge bg-dark text-white ms-1 rounded-pill">2</span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end p-3" aria-labelledby="cartDropdown" style="min-width: 300px">
+              <li class="mb-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div><strong>Produk A</strong><br /><small>Qty: 1</small></div>
+                  <span>Rp20.000</span>
+                </div>
+              </li>
+              <li class="mb-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div><strong>Produk B</strong><br /><small>Qty: 2</small></div>
+                  <span>Rp35.000</span>
+                </div>
+              </li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a href="keranjang.html" class="btn btn-dark w-100">Lihat Keranjang</a></li>
+            </ul>
+          </div>
+  
+          <!-- Akun -->
+          <div class="dropdown">
+            <a class="btn btn-outline-secondary dropdown-toggle" href="#" role="button" id="dropdownAkun" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-person-circle"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownAkun">
+              <li><a class="dropdown-item" href="profil.html">profil</a></li>
+              <li><a class="dropdown-item" href="login.html">Login</a></li>
+              <li><a class="dropdown-item" href="#">Outlet Kami</a></li>
+              <li><a class="dropdown-item" href="#">Hubungi Kami</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section id="productSection" class="py-5 bg-light">
+    <div class="container px-4 px-lg-5 mt-5">
+  
+      <!-- === KATEGORI: MENU KOPI === -->
+      <div class="mb-4">
+        <h2 class="text-center fw-bold">Menu Kopi</h2>
+        <hr class="mx-auto mb-5" style="width: 200px; height: 3px; background-color: #6c4f3d; opacity: 1;" />
+      </div>
+      <div class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+  
+        <!-- 8 Produk Kopi -->
+
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-prodak.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="img/post arabika.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1"> Arabica Gayo 250g</h5>
+                  <p class="text-muted small">floral, fruity, dan cokelat. Cocok untuk manual brew atau espresso, dikemas dalam pouch aluminium foil untuk menjaga kesegaran.--==-</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-success">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-boldtext-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+    </div>
+  </section>
+
+  <section id="productSection" class="py-5 bg-light">
+    <div class="container px-4 px-lg-5 mt-5">
+  
+      <!-- === KATEGORI: MENU NON-KOPI === -->
+      <div class="mb-4">
+        <h2 class="text-center fw-bold">Menu Non Kopi</h2>
+        <hr class="mx-auto mb-5" style="width: 200px; height: 3px; background-color: #6c4f3d; opacity: 1;" />
+      </div>
+      <div class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+  
+        <!-- 4 Produk Kopi -->
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+    </div>
+  </section>
+
+  <section id="productSection" class="py-5 bg-light">
+    <div class="container px-4 px-lg-5 mt-5">
+  
+      <!-- === KATEGORI: MAKANAN === -->
+      <div class="mb-4">
+        <h2 class="text-center fw-bold">Menu Makanan</h2>
+        <hr class="mx-auto mb-5" style="width: 200px; height: 3px; background-color: #6c4f3d; opacity: 1;" />
+      </div>
+      <div class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+  
+        <!-- 8 Produk Makanan -->
+
+
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+        <div class="col mb-5 product-card" data-name="jasa servis laptop"  data-kategori="jasa">
+            <a href="detail-salma.html" class="text-decoration-none text-dark">
+              <div class="card h-100 shadow-sm">
+                <img
+                  src="https://dummyimage.com/450x300/adb5bd/6c757d.jpg"
+                  class="card-img-top"
+                  alt="Jasa Servis Laptop"
+                />
+                <div class="card-body p-4 text-center">
+                  <h5 class="fw-bold mb-1">Espresso</h5>
+                  <p class="text-muted small">kopi hitam pekat untuk penikmat rasa otentik.</p>
+                  <div class="fw-bold text-brown">Mulai Rp100.000</div>
+                </div>
+                <div
+                  class="card-footer p-4 pt-0 border-top-0 bg-transparent text-center text-muted small"
+                >
+                  Klik untuk lihat detail
+                </div>
+              </div>
+            </a>
+          </div>
+    </div>
+  </section>
+  
+
+  <!-- Footer (jika ada) -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2025 LOGOS Coffee. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

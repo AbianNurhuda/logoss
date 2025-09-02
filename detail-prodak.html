@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>Shop Item - Start Bootstrap Template</title>
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Bootstrap icons-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+   <!-- Navbar (opsional: sama seperti di index.html) -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">LOGOS COFFEE</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto fs-5">
+          <li class="nav-item"><a class="nav-link" href="index.html">AboutUs</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Contact</a></li>
+        </ul>
+  
+     <!-- Search Bar Desain Elegan -->
+  <div class="d-flex align-items-center justify-content-center w-10">
+    <form class="d-flex align-items-center px-2 py-2 shadow-sm bg-light" style="border-radius: 50px; width: 100%; max-width: 400px;">
+      <i class="bi bi-search text-muted me-1 fs-5"></i>
+      <input type="search" class="form-control border-0 bg-transparent" placeholder="Cari kopi terbaik..." aria-label="Search" style="outline: none;">
+      <button class="btn btn-dark rounded-pill ms-2 px-4" type="submit">Cari</button>
+    </form>
+  </div>
+    
+  
+        <!-- Troli dan Akun -->
+        <div class="d-flex align-items-center">
+          <!-- Troli -->
+          <div class="dropdown me-3">
+            <a class="btn btn-outline-dark dropdown-toggle" href="#" role="button" id="cartDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-cart-fill me-1"></i>
+              <span class="badge bg-dark text-white ms-1 rounded-pill">2</span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end p-3" aria-labelledby="cartDropdown" style="min-width: 300px">
+              <li class="mb-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div><strong>Produk A</strong><br /><small>Qty: 1</small></div>
+                  <span>Rp20.000</span>
+                </div>
+              </li>
+              <li class="mb-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div><strong>Produk B</strong><br /><small>Qty: 2</small></div>
+                  <span>Rp35.000</span>
+                </div>
+              </li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a href="keranjang.html" class="btn btn-dark w-100">Lihat Keranjang</a></li>
+            </ul>
+          </div>
+  
+          <!-- Akun -->
+          <div class="dropdown">
+            <a class="btn btn-outline-secondary dropdown-toggle" href="#" role="button" id="dropdownAkun" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-person-circle"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownAkun">
+              <li><a class="dropdown-item" href="profil.html">profil</a></li>
+              <li><a class="dropdown-item" href="login.html">Login</a></li>
+              <li><a class="dropdown-item" href="#">Outlet Kami</a></li>
+              <li><a class="dropdown-item" href="#">Hubungi Kami</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+    <!-- SECTION DETAIL PRODUK -->
+    <section class="pt-4 pb-5 bg-white">
+      <div class="container px-4 px-lg-5 my-5">
+        <div class="row">
+          <!-- Gambar & Thumbnail -->
+          <div class="col-md-6">
+            <img
+              id="mainImage"
+              class="img-fluid rounded mb-3 shadow"
+              src="img/post arabika.jpg"
+              alt="Produk Kopi"
+            />
+            <div class="d-flex">
+              <img
+                onclick="changeImage(this)"
+                src="img/gayo.jpeg"
+                class="me-2 border rounded thumb-img"
+                width="100"
+              />
+              <img
+                onclick="changeImage(this)"
+                src="img/gayo2.jpeg"
+                class="me-2 border rounded thumb-img"
+                width="100"
+              />
+              <img
+                onclick="changeImage(this)"
+                src="img/biji.jpeg"
+                class="me-2 border rounded thumb-img"
+                width="100"
+              />
+            </div>
+          </div>
+    
+          <!-- Detail Produk -->
+          <div class="col-md-6">
+            <h3 class="fw-bold">LOGOs Coffee - Arabica Gayo 250g</h3>
+            <p class="text-muted small">
+              SKU: LOGOS-AR-GY250 | Terjual 340+ | ⭐ 4.9 (102 Ulasan)
+            </p>
+    
+            <h4 class="text-brown fw-bold mb-3">Rp65.000</h4>
+    
+            <ul class="text-muted small mb-3">
+              <li><strong>Origin:</strong> Gayo, Aceh</li>
+              <li><strong>Roast Level:</strong> Medium Roast</li>
+              <li><strong>Flavor Notes:</strong> Floral, Fruity, Chocolate</li>
+            </ul>
+    
+            <!-- Jumlah & Tombol -->
+            <div class="d-flex align-items-center mb-3">
+              <label class="me-2">Jumlah:</label>
+              <input
+                type="number"
+                class="form-control text-center me-3"
+                style="width: 70px"
+                value="1"
+                min="1"
+              />
+              <span class="text-muted">Stok: 42</span>
+            </div>
+    
+            <div class="d-flex flex-wrap  gap-3 mt-4">
+              <a href="keranjang.html" target="_blank" class="btn btn-outline-dark px-4 py-2 rounded-pill">
+                Beli Sekarang
+              </a>
+              <a href="#" target="_blank" class="btn btn-outline-dark px-4 py-2 rounded-pill">
+                + Tambahkan Ke Keranjang
+              </a>
+              <a href="https://easyumkm.online/" target="_blank" class="btn btn-outline-dark px-4 py-2 rounded-pill">
+                Belanja di EasyUmkm
+              </a>
+            </div>
+      
+    
+    
+        <!-- Deskripsi Produk -->
+        <div class="mt-5">
+          <h5>Deskripsi Produk</h5>
+          <p class="text-muted">
+            LOGOs Coffee - Arabica Gayo 250g adalah biji kopi pilihan dari dataran tinggi Gayo, Aceh. Disangrai secara medium untuk menjaga keseimbangan rasa antara floral, fruity, dan cokelat. Cocok untuk manual brew atau espresso, dikemas dalam pouch aluminium foil untuk menjaga kesegaran.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Related items section-->
+     <!-- Testimoni Pelanggan -->
+      <div id="ulasan"  class="row mb-4">
+        <div class="col-lg-8 mx-auto">
+          <div class="bg-white p-4 rounded shadow-sm text-center">
+            <p class="mb-3 fst-italic">“LOGOS COFFEE bukan cuma tempat ngopi, tapi tempat menenangkan diri. Rasa kopinya autentik, dan vibes-nya bikin betah.”</p>
+            <h6 class="fw-bold mb-0">— StephenCow, Pelanggan Setia</h6>
+          </div>
+        </div>
+      </div>
+      <!-- CTA Button -->
+      <div class="text-center mt-2 ">
+        <a href="ulasan.html" class="btn btn-outline-dark px-5 py-2 rounded-pill">Beri Ulasan Anda</a>
+      </div>
+
+    <!-- Footer-->
+    <footer class="py-5 bg-dark mt-5">
+      <div class="container">
+        <p class="m-0 text-center text-white">
+          Copyright &copy; Your Website 2023
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      function changeImage(el) {
+        document.getElementById("mainImage").src = el.src;
+      }
+    </script>
+
+    <!-- Bootstrap core JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core theme JS-->
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

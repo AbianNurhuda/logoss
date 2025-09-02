@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard - LogosCoffee</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <style>
+    body {
+      min-height: 100vh;
+      background-color: #f8f9fa;
+    }
+    .sidebar {
+      height: 100vh;
+      background-color: #343a40;
+    }
+    .sidebar .nav-link {
+      color: #ffffff;
+    }
+    .sidebar .nav-link.active {
+      background-color: #495057;
+      font-weight: bold;
+    }
+    .sidebar .nav-link:hover {
+      background-color: #495057;
+    }
+    .header {
+      background-color: #fff;
+      padding: 1rem;
+      border-bottom: 1px solid #dee2e6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Sidebar -->
+      <nav class="col-md-2 d-none d-md-block sidebar py-4">
+        <div class="text-center text-white mb-4">
+          <h5>LogosCoffee</h5>
+          <small>Admin Panel</small>
+        </div>
+        <ul class="nav flex-column px-3">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="admin-produk.html">Kelola Produk</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="admin-pesanan.html">Kelola Pesanan</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="admin-pengguna.html">Data Pengguna</a>
+          </li>
+          <li class="nav-item mt-4">
+            <a class="nav-link text-danger" href="login.html">Logout</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Main Content -->
+      <main class="col-md-10 ms-sm-auto px-md-4">
+        <div class="header d-flex justify-content-between align-items-center">
+          <h4>Dashboard Admin</h4>
+          <span class="text-muted">Selamat datang, Admin!</span>
+        </div>
+
+        <div class="py-4">
+          <!-- Info box -->
+          <div class="row g-3 mb-4">
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <h6 class="card-title">Total Produk</h6>
+                  <p class="fs-4">25</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <h6 class="card-title">Pesanan Masuk</h6>
+                  <p class="fs-4">12</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <h6 class="card-title">Pengguna Terdaftar</h6>
+                  <p class="fs-4">100</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Statistik Penjualan -->
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h5>📊 Statistik Penjualan</h5>
+            <div>
+              <button onclick="exportToExcel()" class="btn btn-success btn-sm">Export Excel</button>
+              <button onclick="exportToPDF()" class="btn btn-danger btn-sm">Export PDF</button>
+            </div>
+          </div>
+
+          <div class="card mb-4">
+            <div class="card-body">
+              <h6 class="card-title">Penjualan Harian (7 Hari Terakhir)</h6>
+              <canvas id="chartHarian" height="100"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <h6 class="card-title">Pendapatan Mingguan (4 Minggu)</h6>
+              <canvas id="chartMingguan" height="100"></canvas>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Script Chart -->
+  <script>
+    // Data dummy
+    const labelsHarian = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"];
+    const dataHarian = [12, 19, 3, 5, 2, 3, 10];
+
+    const labelsMingguan = ["Minggu 1", "Minggu 2", "Minggu 3", "Minggu 4"];
+    const dataMingguan = [500, 700, 450, 900];
+
+    // Chart Harian
+    new Chart(document.getElementById("chartHarian"), {
+      type: "line",
+      data: {
+        labels: labelsHarian,
+        datasets: [{
+          label: "Jumlah Pesanan",
+          data: dataHarian,
+          borderColor: "#e60023",
+          backgroundColor: "rgba(230, 0, 35, 0.1)",
+          fill: true,
+          tension: 0.4
+        }]
+      }
+    });
+
+    // Chart Mingguan
+    new Chart(document.getElementById("chartMingguan"), {
+      type: "bar",
+      data: {
+        labels: labelsMingguan,
+        datasets: [{
+          label: "Pendapatan (Ribu)",
+          data: dataMingguan,
+          backgroundColor: "#e60023"
+        }]
+      }
+    });
+
+    // Export Excel
+    function exportToExcel() {
+      const wb = XLSX.utils.book_new();
+      const ws = XLSX.utils.aoa_to_sheet([
+        ["Hari", "Jumlah Pesanan"],
+        ...labelsHarian.map((label, i) => [label, dataHarian[i]])
+      ]);
+      XLSX.utils.book_append_sheet(wb, ws, "Statistik Harian");
+      XLSX.writeFile(wb, "statistik_penjualan.xlsx");
+    }
+
+    // Export PDF
+    async function exportToPDF() {
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF();
+
+      doc.setFontSize(14);
+      doc.text("Statistik Penjualan Harian", 20, 20);
+
+      labelsHarian.forEach((label, i) => {
+        doc.text(`${label}: ${dataHarian[i]} pesanan`, 20, 30 + i * 10);
+      });
+
+      doc.save("statistik_penjualan.pdf");
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

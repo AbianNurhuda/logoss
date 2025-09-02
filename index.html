@@ -1,0 +1,339 @@
+      <!DOCTYPE html>
+      <html lang="en">
+        <head>
+          <meta charset="utf-8" />
+          <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+          />
+          <meta name="description" content="" />
+          <meta name="author" content="" />
+          <title>Shop Homepage</title>
+          <!-- Favicon-->
+          <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+          <!-- Bootstrap icons-->
+          <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+            rel="stylesheet"
+          />
+          <!-- Core theme CSS (includes Bootstrap)-->
+          <link href="css/styles.css" rel="stylesheet" />
+      <!-- Core theme CSS (css costume)-->
+          <link href="css/style.css" rel="stylesheet" />
+
+
+          
+        </head>
+        <body>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+        <div class="container">
+          <a class="navbar-brand fw-bold fs-4" href="#">LOGOS COFFEE</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav mx-auto fs-5">
+              <li class="nav-item"><a class="nav-link" href="#about">AboutUs</a></li>
+              <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+              <li class="nav-item"><a class="nav-link" href="#ulasan">Contact</a></li>
+            </ul>
+
+        <!-- Search Bar Desain Elegan -->
+      <div class="d-flex align-items-center justify-content-center w-10">
+        <form class="d-flex align-items-center px-2 py-2 shadow-sm bg-light" style="border-radius: 50px; width: 100%; max-width: 400px;">   
+          <input type="search" class="form-control border-0 bg-transparent" placeholder="Cari kopi terbaik..." aria-label="Search" style="outline: none;">
+          <button class="btn btn-dark rounded-pill ms-2 px-4" type="submit">Cari</button>
+        </form>
+      </div>
+        
+
+            <!-- Troli dan Akun -->
+            <div class="d-flex align-items-center">
+              <!-- Troli -->
+              <div class="dropdown me-3">
+                <a class="btn btn-outline-dark dropdown-toggle" href="#" role="button" id="cartDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                  <i class="bi bi-cart-fill me-1"></i>
+                  <span class="badge bg-dark text-white ms-1 rounded-pill">2</span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end p-3" aria-labelledby="cartDropdown" style="min-width: 300px">
+                  <li class="mb-2">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div><strong>Produk A</strong><br /><small>Qty: 1</small></div>
+                      <span>Rp20.000</span>
+                    </div>
+                  </li>
+                  <li class="mb-2">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div><strong>Produk B</strong><br /><small>Qty: 2</small></div>
+                      <span>Rp35.000</span>
+                    </div>
+                  </li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li><a href="keranjang.html" class="btn btn-dark w-100">Lihat Keranjang</a></li>
+                  </ul>
+                </div>
+
+                <!-- Akun -->
+                <div class="dropdown">
+                  <a class="btn btn-outline-secondary dropdown-toggle" href="#" role="button" id="dropdownAkun" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="bi bi-person-circle"></i>
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownAkun">
+                    <li><a class="dropdown-item" href="profil.html">profil</a></li>
+                    <li><a class="dropdown-item" href="login.html">Login</a></li>
+                    <li><a class="dropdown-item" href="#">Outlet Kami</a></li>
+                    <li><a class="dropdown-item" href="https://wa.me/6289530711113">Hubungi Kami</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+      </nav>
+          <!-- HEADER -->
+      <!-- HEADER -->
+<header class="hero d-flex align-items-center justify-content-center text-center text-white position-relative" 
+        style="background: url('img/header.jpeg') center/cover no-repeat; min-height: 80vh;">
+
+  <!-- Overlay gelap -->
+  <div style="position: absolute; inset: 0; background-color: rgba(0,0,0,0.7);"></div>
+
+  <div class="container text-center position-relative" data-aos="fade-up">
+    <div class="row align-items-center flex-column text-center">
+
+      <!-- Logo besar -->
+      <div class="col-lg-6 mb-4 d-flex justify-content-center align-items-center">
+        <img src="img/LOGOS_COFFEE_resized_navbar.png" alt="LOGOS COFFEE Logo"
+             class="img-fluid w-auto"
+             style="height: 220px;" />
+      </div>
+
+      <h1 class="display-4 fw-bold text-white">Temukan Produk Kopi Terbaik</h1>
+      <p class="lead text-white">Bukan Sekadar Kopi, Tapi Teman dalam Keheningan.</p>
+
+      <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+        <a href="produk.html" target="_blank" class="btn btn-outline-light px-4 py-2 rounded-pill">
+          Jelajahi Produk UMKM
+        </a>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+
+      <!-- Gaya tambahan untuk layar kecil -->
+      <style>
+        @media (max-width: 576px) {
+          .btn {
+            padding: 6px 12px;
+            font-size: 14px;
+          }
+
+          .navbar-brand {
+            font-size: 20px;
+          }
+        }
+
+          </style>
+          
+          <!-- Gaya tombol carousel -->
+          <style>
+            
+            .custom-carousel-btn {
+              width: 50px;
+              height: 50px;
+              background-color: white;
+              border-radius: 50%;
+              top: 50%;
+              transform: translateY(-50%);
+            }
+
+            .carousel-control-prev-icon,
+            .carousel-control-next-icon {
+              background-size: 100% 100%;
+              filter: invert(100%);
+            }
+          </style>
+
+      <!-- bagian body -->
+        <section id="about" class="py-5  text-dark">
+          <div class="container">
+            <div class="row mb-5">
+              <div class="col">
+                <p class="fs-2 text-dark text-center">
+                  <strong>ABOUT US</strong> 
+                </p>
+              </div>
+            </div>
+            <!-- Pembuka (Full-width Text) -->
+            <div class="row mb-5">
+              <div class="col">
+                <p class="fs-5 text-dark">
+                  <strong>LogosCoffee</strong> hadir sebagai oase bagi pecinta kopi lokal. Kami memadukan pengalaman menikmati kopi berkualitas tinggi dengan suasana santai dan interior hangat. Setiap cangkir yang kami sajikan bukan hanya minuman, tapi pengalaman — menghadirkan rasa, aroma, dan cerita dari biji kopi pilihan yang diracik dengan sepenuh hati. Komitmen kami adalah menghadirkan cita rasa terbaik sambil memberdayakan petani kopi lokal Indonesia.
+                </p>
+              </div>
+            </div>
+
+            <!-- Baris 1: Teks kiri, gambar kanan -->
+            <div class="row align-items-center mb-5">
+              <div class="col-md-6 mb-4 mb-md-0">
+                <p class="fs-5 text-dark">
+                  <strong>LogosCoffee</strong> adalah coffee shop yang hadir membawa cita rasa lokal ke dalam setiap cangkir kopi. Kami percaya bahwa setiap tegukan kopi menyimpan cerita yang layak untuk dibagikan. Melalui interior hangat dan biji kopi berkualitas, kami menciptakan ruang nyaman bagi siapa saja yang ingin menikmati kopi dengan suasana yang menyenangkan.
+                </p>
+              </div>
+              <div class="col-md-6 text-center">
+                <img src="img/interior.jpeg" alt="Tentang Kami" class="img-fluid rounded shadow">
+              </div>
+            </div>
+
+            <!-- Baris 2: Gambar kiri, teks kanan -->
+            <div class="row align-items-center ">
+              <div class="col-md-6 text-center mb-4 mb-md-0">
+                <img src="img/barista.jpeg" alt="Misi Kami" class="img-fluid rounded shadow">
+              </div>
+              <div class="col-md-6">
+                <p class="fs-5 text-dark">
+                  Kami bekerja sama dengan petani lokal untuk menyediakan biji kopi terbaik, diproses dengan penuh perhatian oleh barista profesional kami. Tidak hanya menyajikan kopi, <strong>LogosCoffee</strong> juga menjadi wadah interaksi sosial yang mendorong kreativitas, inspirasi, dan koneksi antarmanusia dalam suasana yang menyenangkan.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- keunggulan prodak -->
+      <!-- Section Cerita Produk / Signature -->
+      <section id="signature" class="py-5 bg-light text-dark">
+        <div class="container">
+          <div class="row mb-4 text-center">
+            <div class="col">
+              <h2 class="fw-bold">Dari Biji ke Cerita</h2>
+              <p class="text-muted">Kenali lebih dekat pilihan terbaik dari LOGOS Coffee</p>
+            </div>
+          </div>
+          <div class="row align-items-center">
+            <div class="col-md-6 order-md-2">
+              <img src="img/coldbrew.jpeg" class="img-fluid rounded shadow" alt="Produk Unggulan">
+            </div>
+            <div class="col-md-6 order-md-1">
+              <p class="fs-5">
+                LOGOS Coffee memiliki tiga produk unggulan: <strong>House Blend</strong> untuk pencinta klasik, <strong>Single Origin</strong> bagi penjelajah rasa, dan <strong>Cold Brew</strong> untuk penyegar harian. Setiap produk membawa pengalaman rasa yang unik.
+              </p>
+            </div>
+          </div>
+          <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+              <img src="img/biji.jpeg" class="img-fluid rounded shadow" alt="Biji Kopi">
+            </div>
+            <div class="col-md-6">
+              <p class="fs-5">
+                Setiap biji kopi kami dipilih langsung dari petani lokal yang berkomitmen pada kualitas dan keberlanjutan. Dengan proses sangrai yang presisi, kami menghadirkan profil rasa yang kaya — dari nutty, chocolaty, hingga fruity — untuk setiap selera.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+        <section class="py-5 bg-light">
+          <div class="container px-4 px-lg-5">
+            <!-- Judul Section -->
+            <div class="text-center mb-5">
+              <h2 class="fw-bold" style="font-family: 'Playfair Display', serif; color: #2C1B0B;">Kenapa Memilih LOGOS COFFEE?</h2>
+              <p class="text-muted">Kami hadir bukan hanya untuk menjual kopi, tapi menciptakan pengalaman.</p>
+            </div>
+        
+            <!-- Keunggulan Kami -->
+            <div class="row g-4 mb-5">
+              <div class="col-md-4 text-center">
+                <img src="img/coffee-beans.png" alt="Biji Kopi" width="60">
+                <h5 class="fw-bold mt-3">Biji Kopi Terbaik</h5>
+                <p class="text-muted">Dipetik langsung dari petani lokal pilihan dan diproses secara profesional.</p>
+              </div>
+              <div class="col-md-4 text-center">
+                <img src="https://cdn-icons-png.flaticon.com/512/706/706195.png" alt="Barista" width="60">
+                <h5 class="fw-bold mt-3">Barista Profesional</h5>
+                <p class="text-muted">Setiap cangkir disajikan dengan teknik dan rasa penuh ketulusan.</p>
+              </div>
+              <div class="col-md-4 text-center">
+                <img src="https://cdn-icons-png.flaticon.com/512/535/535285.png" alt="Suasana" width="60">
+                <h5 class="fw-bold mt-3">Suasana Hangat</h5>
+                <p class="text-muted">Tempat untuk bersantai, berdiskusi, atau menemukan inspirasi baru.</p>
+              </div>
+            </div>
+        
+            <!-- Testimoni Pelanggan -->
+            <div id="ulasan"  class="row mb-4">
+              <div class="col-lg-8 mx-auto">
+                <div class="bg-white p-4 rounded shadow-sm text-center">
+                  <p class="mb-3 fst-italic">“LOGOS COFFEE bukan cuma tempat ngopi, tapi tempat menenangkan diri. Rasa kopinya autentik, dan vibes-nya bikin betah.”</p>
+                  <h6 class="fw-bold mb-0">— StephenCow, Pelanggan Setia</h6>
+                </div>
+              </div>
+            </div>
+            
+        
+            <!-- CTA Button -->
+            <div class="text-center mt-4 ">
+              <a href="ulasan.html" class="btn btn-outline-dark px-5 py-2 rounded-pill">Beri Ulasan Anda</a>
+            </div>
+            <div class="text-center mt-4">
+              <a href="https://wa.me/6289530711113" class="btn btn-outline-dark px-5 py-2 rounded-pill">Hubungi Kami Sekarang</a>
+            </div>
+            
+          </div>
+        </section>
+
+        <section id="lokasi" class="py-5 bg-light">
+          <div class="container text-center">
+            <h2 class="mb-4" style="font-family: 'Playfair Display', serif;">Kunjungi Kami</h2>
+            <p class="mb-4 text-muted">Temui kami secara langsung di lokasi kedai kami berikut:</p>
+        
+            <div class="ratio ratio-16x9">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63336.88205600491!2d107.5260715390625!3d-6.8727473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e5d4e9fafe5d%3A0x899e1125b5e31a12!2sCimahi%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1625914368289!5m2!1sid!2sid" 
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-5" style="background-color: #f3f2f0;">
+          <div class="container">
+            <div class="p-4 rounded shadow-sm text-center" style="border: 1px dashed #a38c7d;">
+              <h2 class="display-6 fw-semibold" style="font-family: 'Playfair Display', serif; color: #4b3621;">
+                TERIMAKASIH & ENJOY YOUR LIFE
+              </h2>
+              <p class="mt-3 text-muted">
+                Semoga harimu sehangat secangkir kopi dari kami ☕
+              </p>
+            </div>
+          </div>
+        </section>
+
+
+          <!-- Footer-->
+          <footer class="py-4 bg-dark text-white text-center">
+            <div class="container">© 2025 TOKO KITA - UMKM Indonesia</div>
+          </footer>
+
+        
+        
+
+
+          <!-- Bootstrap core JS-->
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+          <!-- Core theme JS-->
+          <script src="js/scripts.js"></script>
+        </body>
+
+      </body>
+
+
+      </html>
